@@ -2,7 +2,7 @@ import React, {useState, useEffect} from 'react'
 import { useNavigate } from 'react-router-dom'
 
 export function Component() {
-    const API_URL = "http://localhost:3000"
+    const API_URL = import.meta.env.VITE_API_URL
     const [pokedex, setPokedex] = useState([])
     const [type, setType] = useState([])
     const [search, setSearch] = useState("")
@@ -133,7 +133,7 @@ export function Component() {
             {paginationPokedex.map((ex) => (
                 <button onClick={() => pokemonDetail(ex.pokedex_id) } className="bg-white rounded-md bg-[url('/src/assets/bg.jpg')] w-50 h-full flex flex-col justify-center items-center">
                     <span className="font-bold pt-2">{ex.name}</span>
-                    <img src={ex.image} className="w-40 h-40 pt-5"></img>
+                    <img src={`${API_URL}${ex.image}`} className="w-40 h-40 pt-5"></img>
                     <div className="flex gap-3 pt-5">
                         <span className={`${typeColor(ex.type1.name)} w-20 py-1`}>{ex.type1.name}</span>
                         {ex.type2?.name && (

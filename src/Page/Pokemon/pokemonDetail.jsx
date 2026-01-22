@@ -6,7 +6,7 @@ import { PokemonEvolution } from "./PokemonEvolution";
 
 
 export function PokemonDetail() {
-    const API_URL = "http://localhost:3000"
+    const API_URL = import.meta.env.VITE_API_URL
 
     const [pokemon, setPokemon] = useState({})
     const [stats, setStats] = useState({})
@@ -164,7 +164,7 @@ export function PokemonDetail() {
 
             {/* Image & Stats */}
             <div className="flex md:align-center flex-col md:flex-row md:items-center justify-around border-b border-gray-300 pb-2">
-                <img className="w-100" src={pokemon.image}></img>
+                <img className="w-100" src={`${API_URL}${pokemon.image}`}></img>
                 <div className="flex flex-col gap-5">
                     <div>
                         <span className="font-bold text-center text-3xl">Stats</span>

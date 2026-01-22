@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react"
 import { useParams } from "react-router-dom"
 
 export function GameDetail() {
-    const API_URL = "http://localhost:3000/game"
+    const API_URL = import.meta.env.VITE_API_URL
     const [game, setGame] = useState({})
     const { id } = useParams()
 
@@ -11,7 +11,7 @@ export function GameDetail() {
     useEffect(() => {
         const getGame = async () => {
             try {
-                const res = await fetch(`${API_URL}/${id}`)
+                const res = await fetch(`${API_URL}/game/${id}`)
                 const json = await res.json()
 
                 setGame(json.data)
@@ -24,15 +24,10 @@ export function GameDetail() {
         getGame()
     }, [])
 
-
-    const download = (file) => {
-    
-    }
-
     return (
         <div className="bg-gray-100 flex pl-10 pt-10 pr-10 border-2 border-gray-300 flex m-10 h-110 rounded-md gap-20">
             <div className="">
-                <img className="w-100 h-90" src={`${game.image}`} ></img>
+                <img className="w-100 h-90" src={`${API_URL}${game.image}`} ></img>
             </div>
             <div className="flex flex-col justify-between pb-10 w-full">
                 <div className="flex flex-col gap-10">
@@ -56,7 +51,7 @@ export function GameDetail() {
                 </div>
 
                 <div className="flex justify-center">
-                    <button className="bg-linear-to-b from-red-800 to-red-500 font-bold text-white rounded-md px-10 py-2"><a href={game.file} >Download Now</a></button>
+                    <button className="bg-linear-to-b from-red-800 to-red-500 font-bold text-white rounded-md px-10 py-2"><a href={`${API_URL}${game.file}`} >Download Now</a></button>
                 </div>
             </div>
         </div>
