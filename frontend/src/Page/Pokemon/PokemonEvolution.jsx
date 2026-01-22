@@ -2,6 +2,7 @@ import React from "react";
 import { MoveRight } from "lucide-react";
 
 export function PokemonEvolution({ pokemon, evolvesTo, onPokemonClick }) {
+
     return (
         <div className="flex items-center gap-10">
 
@@ -37,6 +38,7 @@ export function PokemonEvolution({ pokemon, evolvesTo, onPokemonClick }) {
 }
 
 function PokemonCircle({ pokemon, onClick }) {
+    const API_URL = import.meta.env.VITE_API_URL
     return (
         <button
             onClick={onClick}
@@ -46,7 +48,7 @@ function PokemonCircle({ pokemon, onClick }) {
                        cursor-pointer hover:scale-105 transition"
         >
             <img
-                src={pokemon.image}
+                src={`${API_URL}${pokemon.image}`}
                 alt={pokemon.name}
                 className="w-15 md:w-28 h-15 md:h-28"
             />

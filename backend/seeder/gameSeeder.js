@@ -5,83 +5,83 @@ async function gameSeeder(){
         const games = [
             {
                 name: "Pokemon Red",
-                image: "http://localhost:3000/uploads/game/image/pokemon_red.jpg",
+                image: "/uploads/game/image/pokemon_red.jpg",
                 gen_id: 1,
                 console: "Game Boy Color",
                 format: "GB",
-                file: "http://localhost:3000/uploads/game/download/pokemon_red.gb",
+                file: "/uploads/game/download/pokemon_red.gb",
                 developer: "Game Freak"
             },
             {
                 name: "Pokemon Blue",
-                image: "http://localhost:3000/uploads/game/image/pokemon_blue.jpg",
+                image: "/uploads/game/image/pokemon_blue.jpg",
                 gen_id: 1,
                 console: "Game Boy Color",
                 format: "GB",
-                file: "http://localhost:3000/uploads/game/download/pokemon_blue.gb",
+                file: "/uploads/game/download/pokemon_blue.gb",
                 developer: "Game Freak"
             },
             {
                 name: "Pokemon Yellow",
-                image: "http://localhost:3000/uploads/game/image/pokemon_yellow.jpg",
+                image: "/uploads/game/image/pokemon_yellow.jpg",
                 gen_id: 1,
                 console: "Game Boy Color",
                 format: "GB",
-                file: "http://localhost:3000/uploads/game/download/pokemon_yellow.gb",
+                file: "/uploads/game/download/pokemon_yellow.gb",
                 developer: "Game Freak"
             },
             {
                 name: "Pokemon Gold",
-                image: "http://localhost:3000/uploads/game/image/pokemon_gold.jpg",
+                image: "/uploads/game/image/pokemon_gold.jpg",
                 gen_id: 2,
                 console: "Game Boy Color",
                 format: 'GBC',
-                file: "http://localhost:3000/uploads/game/download/pokemon_gold.gbc",
+                file: "/uploads/game/download/pokemon_gold.gbc",
                 developer: "Game Freak"
             },
             {
                 name: "Pokemon Silver",
-                image: "http://localhost:3000/uploads/game/image/pokemon_silver.jpg",
+                image: "/uploads/game/image/pokemon_silver.jpg",
                 gen_id: 2,
                 console: "Game Boy Color",
                 format: "GBC",
-                file: "http://localhost:3000/uploads/game/download/pokemon_silver.gbc",
+                file: "/uploads/game/download/pokemon_silver.gbc",
                 developer: "Game Freak"
             },
             {
                 name: "Pokemon Crystal",
-                image: "http://localhost:3000/uploads/game/image/pokemon_crystal.jpg",
+                image: "/uploads/game/image/pokemon_crystal.jpg",
                 gen_id: 2,
                 console: "Game Boy Color",
                 format: "GBC",
-                file: "http://localhost:3000/uploads/game/download/pokemon_crystal.gbc",
+                file: "/uploads/game/download/pokemon_crystal.gbc",
                 developer: "Game Freak"
             },
             {
                 name: "Pokemon Ruby",
-                image: "http://localhost:3000/uploads/game/image/pokemon_ruby.jpg",
+                image: "/uploads/game/image/pokemon_ruby.jpg",
                 gen_id: 3,
                 console: "Game Boy Advance",
                 format: "GBA",
-                file: "http://localhost:3000/uploads/game/download/pokemon_ruby.gba",
+                file: "/uploads/game/download/pokemon_ruby.gba",
                 developer: "Game Freak"
             },
             {
                 name: "Pokemon Sapphire",
-                image: "http://localhost:3000/uploads/game/image/pokemon_sapphire.jpg",
+                image: "/uploads/game/image/pokemon_sapphire.jpg",
                 gen_id: 3,
                 console: "Game Boy Advance",
                 format: "GBA",
-                file: "http://localhost:3000/uploads/game/download/pokemon_sapphire.gba",
+                file: "/uploads/game/download/pokemon_sapphire.gba",
                 developer: "Game Freak"
             },
             {
                 name: "Pokemon Emerald",
-                image: "http://localhost:3000/uploads/game/image/pokemon_emerald.jpg",
+                image: "/uploads/game/image/pokemon_emerald.jpg",
                 gen_id: 3,
                 console: "Game Boy Advance",
                 format: "GBA",
-                file: "http://localhost:3000/uploads/game/download/pokemon_emerald.gba",
+                file: "/uploads/game/download/pokemon_emerald.gba",
                 developer: "Game Freak"
             }
         ]

@@ -48,11 +48,11 @@ exports.updateGame = async (req, res) => {
         const {name, gen_id, console, developer, format} = req.body
 
         const imageUrl = req.file
-        ? `http://localhost:3000/uploads/game/image/${req.file.filename}`
+        ? `/uploads/game/image/${req.file.filename}`
         : null
 
         const fileUrl = req.file
-            ? `http://localhost:3000/uploads/game/download/${req.file.filename}`
+            ? `/uploads/game/download/${req.file.filename}`
             : null;
 
         const exist = await game.getGameById(id)
@@ -91,11 +91,11 @@ exports.createGame = async (req, res) => {
     try {
         const { name, gen_id, console, developer, format } = req.body
         const imageUrl = req.file
-            ? `http://localhost:3000/uploads/game/image/${req.file.filename}`
+            ? `/uploads/game/image/${req.file.filename}`
             : null
 
         const fileUrl = req.file
-            ? `http://localhost:3000/uploads/game/download/${req.file.filename}`
+            ? `/uploads/game/download/${req.file.filename}`
             : null;
 
         if (!name || !imageUrl || !gen_id || !console || !developer || !fileUrl || !format) {
